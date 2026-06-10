@@ -1,0 +1,9 @@
+function sortBy(arr, fn){
+    return arr.sort((a, b) => fn(a) - fn(b));
+}
+
+let arr = [6, 2, 13, 9, 20, 15, 1];
+
+let regra = (x) => x;
+
+console.log(sortBy(arr, regra));

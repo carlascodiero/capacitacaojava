@@ -1,0 +1,10 @@
+async function add2Promises (pro1, pro2){
+    let n1 = await pro1;
+    let n2 = await pro2;
+    return n1 + n2;
+}
+
+let p1 = new Promise(resolve => setTimeout(() => resolve(2), 20));
+let p2 = new Promise(resolve => setTimeout(() => resolve(5), 60));
+
+console.log(await add2Promises(p1, p2));

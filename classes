@@ -1,0 +1,26 @@
+class arrayWrapper{
+    constructor(n){
+        this.n = n;
+    }
+
+    valueOf(){
+        let soma = 0;
+        for (let i = 0; i < this.n.length; i++){
+            soma += this.n[i];
+        }
+        return soma;
+    }
+
+    toString(){
+        let miolo = this.n.join(",");
+        let texto = "[" + miolo + "]";
+        return texto;
+    }
+}
+
+
+let obj1 = new arrayWrapper([1, 2]);
+let obj2 = new arrayWrapper([3, 4]);
+
+console.log(obj1 + obj2);
+console.log(String(obj1) + String(obj2));
